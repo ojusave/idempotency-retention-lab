@@ -1,0 +1,3622 @@
+[
+  {
+    "case": "original-comment-order",
+    "policy": "admission",
+    "observed": {
+      "retry": 202,
+      "lookup_effects": 0,
+      "commit_order": [
+        2,
+        1
+      ]
+    },
+    "final": {
+      "effects": 2,
+      "effect_operations": [
+        1,
+        2
+      ],
+      "admissions": 2,
+      "retained": {
+        "\"example-key\"": 2
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 10
+        },
+        {
+          "id": 2,
+          "state": "succeeded",
+          "admitted": 11,
+          "terminal": 12,
+          "deadline": 21
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": 10
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "expire",
+        "op": 1,
+        "state": "pending",
+        "deadline": 10
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "admit",
+        "op": 2,
+        "deadline": 21
+      },
+      {
+        "t": 11,
+        "event": "response",
+        "op": 2,
+        "status": 202
+      },
+      {
+        "t": 12,
+        "event": "advance"
+      },
+      {
+        "t": 12,
+        "event": "terminal",
+        "op": 2,
+        "state": "succeeded",
+        "deadline": 21
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 10
+      }
+    ],
+    "round": 1
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "admission",
+    "observed": {
+      "retry": 202,
+      "lookup_effects": 0,
+      "commit_order": [
+        2,
+        1
+      ]
+    },
+    "final": {
+      "effects": 2,
+      "effect_operations": [
+        1,
+        2
+      ],
+      "admissions": 2,
+      "retained": {
+        "\"example-key\"": 2
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 10
+        },
+        {
+          "id": 2,
+          "state": "succeeded",
+          "admitted": 11,
+          "terminal": 12,
+          "deadline": 21
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": 10
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "expire",
+        "op": 1,
+        "state": "pending",
+        "deadline": 10
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "admit",
+        "op": 2,
+        "deadline": 21
+      },
+      {
+        "t": 11,
+        "event": "response",
+        "op": 2,
+        "status": 202
+      },
+      {
+        "t": 12,
+        "event": "advance"
+      },
+      {
+        "t": 12,
+        "event": "terminal",
+        "op": 2,
+        "state": "succeeded",
+        "deadline": 21
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 10
+      }
+    ],
+    "round": 2
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "admission",
+    "observed": {
+      "retry": 202,
+      "lookup_effects": 0,
+      "commit_order": [
+        2,
+        1
+      ]
+    },
+    "final": {
+      "effects": 2,
+      "effect_operations": [
+        1,
+        2
+      ],
+      "admissions": 2,
+      "retained": {
+        "\"example-key\"": 2
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 10
+        },
+        {
+          "id": 2,
+          "state": "succeeded",
+          "admitted": 11,
+          "terminal": 12,
+          "deadline": 21
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": 10
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "expire",
+        "op": 1,
+        "state": "pending",
+        "deadline": 10
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "admit",
+        "op": 2,
+        "deadline": 21
+      },
+      {
+        "t": 11,
+        "event": "response",
+        "op": 2,
+        "status": 202
+      },
+      {
+        "t": 12,
+        "event": "advance"
+      },
+      {
+        "t": 12,
+        "event": "terminal",
+        "op": 2,
+        "state": "succeeded",
+        "deadline": 21
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 10
+      }
+    ],
+    "round": 3
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "admission",
+    "observed": {
+      "retry": 202,
+      "lookup_effects": 0,
+      "commit_order": [
+        2,
+        1
+      ]
+    },
+    "final": {
+      "effects": 2,
+      "effect_operations": [
+        1,
+        2
+      ],
+      "admissions": 2,
+      "retained": {
+        "\"example-key\"": 2
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 10
+        },
+        {
+          "id": 2,
+          "state": "succeeded",
+          "admitted": 11,
+          "terminal": 12,
+          "deadline": 21
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": 10
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "expire",
+        "op": 1,
+        "state": "pending",
+        "deadline": 10
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "admit",
+        "op": 2,
+        "deadline": 21
+      },
+      {
+        "t": 11,
+        "event": "response",
+        "op": 2,
+        "status": 202
+      },
+      {
+        "t": 12,
+        "event": "advance"
+      },
+      {
+        "t": 12,
+        "event": "terminal",
+        "op": 2,
+        "state": "succeeded",
+        "deadline": 21
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 10
+      }
+    ],
+    "round": 4
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "admission",
+    "observed": {
+      "retry": 202,
+      "lookup_effects": 0,
+      "commit_order": [
+        2,
+        1
+      ]
+    },
+    "final": {
+      "effects": 2,
+      "effect_operations": [
+        1,
+        2
+      ],
+      "admissions": 2,
+      "retained": {
+        "\"example-key\"": 2
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 10
+        },
+        {
+          "id": 2,
+          "state": "succeeded",
+          "admitted": 11,
+          "terminal": 12,
+          "deadline": 21
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": 10
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "expire",
+        "op": 1,
+        "state": "pending",
+        "deadline": 10
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "admit",
+        "op": 2,
+        "deadline": 21
+      },
+      {
+        "t": 11,
+        "event": "response",
+        "op": 2,
+        "status": 202
+      },
+      {
+        "t": 12,
+        "event": "advance"
+      },
+      {
+        "t": 12,
+        "event": "terminal",
+        "op": 2,
+        "state": "succeeded",
+        "deadline": 21
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 10
+      }
+    ],
+    "round": 5
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "admission",
+    "observed": {
+      "retry": 202,
+      "lookup_effects": 0,
+      "commit_order": [
+        2,
+        1
+      ]
+    },
+    "final": {
+      "effects": 2,
+      "effect_operations": [
+        1,
+        2
+      ],
+      "admissions": 2,
+      "retained": {
+        "\"example-key\"": 2
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 10
+        },
+        {
+          "id": 2,
+          "state": "succeeded",
+          "admitted": 11,
+          "terminal": 12,
+          "deadline": 21
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": 10
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "expire",
+        "op": 1,
+        "state": "pending",
+        "deadline": 10
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "admit",
+        "op": 2,
+        "deadline": 21
+      },
+      {
+        "t": 11,
+        "event": "response",
+        "op": 2,
+        "status": 202
+      },
+      {
+        "t": 12,
+        "event": "advance"
+      },
+      {
+        "t": 12,
+        "event": "terminal",
+        "op": 2,
+        "state": "succeeded",
+        "deadline": 21
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 10
+      }
+    ],
+    "round": 6
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "admission",
+    "observed": {
+      "retry": 202,
+      "lookup_effects": 0,
+      "commit_order": [
+        2,
+        1
+      ]
+    },
+    "final": {
+      "effects": 2,
+      "effect_operations": [
+        1,
+        2
+      ],
+      "admissions": 2,
+      "retained": {
+        "\"example-key\"": 2
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 10
+        },
+        {
+          "id": 2,
+          "state": "succeeded",
+          "admitted": 11,
+          "terminal": 12,
+          "deadline": 21
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": 10
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "expire",
+        "op": 1,
+        "state": "pending",
+        "deadline": 10
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "admit",
+        "op": 2,
+        "deadline": 21
+      },
+      {
+        "t": 11,
+        "event": "response",
+        "op": 2,
+        "status": 202
+      },
+      {
+        "t": 12,
+        "event": "advance"
+      },
+      {
+        "t": 12,
+        "event": "terminal",
+        "op": 2,
+        "state": "succeeded",
+        "deadline": 21
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 10
+      }
+    ],
+    "round": 7
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "admission",
+    "observed": {
+      "retry": 202,
+      "lookup_effects": 0,
+      "commit_order": [
+        2,
+        1
+      ]
+    },
+    "final": {
+      "effects": 2,
+      "effect_operations": [
+        1,
+        2
+      ],
+      "admissions": 2,
+      "retained": {
+        "\"example-key\"": 2
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 10
+        },
+        {
+          "id": 2,
+          "state": "succeeded",
+          "admitted": 11,
+          "terminal": 12,
+          "deadline": 21
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": 10
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "expire",
+        "op": 1,
+        "state": "pending",
+        "deadline": 10
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "admit",
+        "op": 2,
+        "deadline": 21
+      },
+      {
+        "t": 11,
+        "event": "response",
+        "op": 2,
+        "status": 202
+      },
+      {
+        "t": 12,
+        "event": "advance"
+      },
+      {
+        "t": 12,
+        "event": "terminal",
+        "op": 2,
+        "state": "succeeded",
+        "deadline": 21
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 10
+      }
+    ],
+    "round": 8
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "admission",
+    "observed": {
+      "retry": 202,
+      "lookup_effects": 0,
+      "commit_order": [
+        2,
+        1
+      ]
+    },
+    "final": {
+      "effects": 2,
+      "effect_operations": [
+        1,
+        2
+      ],
+      "admissions": 2,
+      "retained": {
+        "\"example-key\"": 2
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 10
+        },
+        {
+          "id": 2,
+          "state": "succeeded",
+          "admitted": 11,
+          "terminal": 12,
+          "deadline": 21
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": 10
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "expire",
+        "op": 1,
+        "state": "pending",
+        "deadline": 10
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "admit",
+        "op": 2,
+        "deadline": 21
+      },
+      {
+        "t": 11,
+        "event": "response",
+        "op": 2,
+        "status": 202
+      },
+      {
+        "t": 12,
+        "event": "advance"
+      },
+      {
+        "t": 12,
+        "event": "terminal",
+        "op": 2,
+        "state": "succeeded",
+        "deadline": 21
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 10
+      }
+    ],
+    "round": 9
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "admission",
+    "observed": {
+      "retry": 202,
+      "lookup_effects": 0,
+      "commit_order": [
+        2,
+        1
+      ]
+    },
+    "final": {
+      "effects": 2,
+      "effect_operations": [
+        1,
+        2
+      ],
+      "admissions": 2,
+      "retained": {
+        "\"example-key\"": 2
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 10
+        },
+        {
+          "id": 2,
+          "state": "succeeded",
+          "admitted": 11,
+          "terminal": 12,
+          "deadline": 21
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": 10
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "expire",
+        "op": 1,
+        "state": "pending",
+        "deadline": 10
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "admit",
+        "op": 2,
+        "deadline": 21
+      },
+      {
+        "t": 11,
+        "event": "response",
+        "op": 2,
+        "status": 202
+      },
+      {
+        "t": 12,
+        "event": "advance"
+      },
+      {
+        "t": 12,
+        "event": "terminal",
+        "op": 2,
+        "state": "succeeded",
+        "deadline": 21
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 10
+      }
+    ],
+    "round": 10
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "admission",
+    "observed": {
+      "retry": 202,
+      "lookup_effects": 0,
+      "commit_order": [
+        2,
+        1
+      ]
+    },
+    "final": {
+      "effects": 2,
+      "effect_operations": [
+        1,
+        2
+      ],
+      "admissions": 2,
+      "retained": {
+        "\"example-key\"": 2
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 10
+        },
+        {
+          "id": 2,
+          "state": "succeeded",
+          "admitted": 11,
+          "terminal": 12,
+          "deadline": 21
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": 10
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "expire",
+        "op": 1,
+        "state": "pending",
+        "deadline": 10
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "admit",
+        "op": 2,
+        "deadline": 21
+      },
+      {
+        "t": 11,
+        "event": "response",
+        "op": 2,
+        "status": 202
+      },
+      {
+        "t": 12,
+        "event": "advance"
+      },
+      {
+        "t": 12,
+        "event": "terminal",
+        "op": 2,
+        "state": "succeeded",
+        "deadline": 21
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 10
+      }
+    ],
+    "round": 11
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "admission",
+    "observed": {
+      "retry": 202,
+      "lookup_effects": 0,
+      "commit_order": [
+        2,
+        1
+      ]
+    },
+    "final": {
+      "effects": 2,
+      "effect_operations": [
+        1,
+        2
+      ],
+      "admissions": 2,
+      "retained": {
+        "\"example-key\"": 2
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 10
+        },
+        {
+          "id": 2,
+          "state": "succeeded",
+          "admitted": 11,
+          "terminal": 12,
+          "deadline": 21
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": 10
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "expire",
+        "op": 1,
+        "state": "pending",
+        "deadline": 10
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "admit",
+        "op": 2,
+        "deadline": 21
+      },
+      {
+        "t": 11,
+        "event": "response",
+        "op": 2,
+        "status": 202
+      },
+      {
+        "t": 12,
+        "event": "advance"
+      },
+      {
+        "t": 12,
+        "event": "terminal",
+        "op": 2,
+        "state": "succeeded",
+        "deadline": 21
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 10
+      }
+    ],
+    "round": 12
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "admission",
+    "observed": {
+      "retry": 202,
+      "lookup_effects": 0,
+      "commit_order": [
+        2,
+        1
+      ]
+    },
+    "final": {
+      "effects": 2,
+      "effect_operations": [
+        1,
+        2
+      ],
+      "admissions": 2,
+      "retained": {
+        "\"example-key\"": 2
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 10
+        },
+        {
+          "id": 2,
+          "state": "succeeded",
+          "admitted": 11,
+          "terminal": 12,
+          "deadline": 21
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": 10
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "expire",
+        "op": 1,
+        "state": "pending",
+        "deadline": 10
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "admit",
+        "op": 2,
+        "deadline": 21
+      },
+      {
+        "t": 11,
+        "event": "response",
+        "op": 2,
+        "status": 202
+      },
+      {
+        "t": 12,
+        "event": "advance"
+      },
+      {
+        "t": 12,
+        "event": "terminal",
+        "op": 2,
+        "state": "succeeded",
+        "deadline": 21
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 10
+      }
+    ],
+    "round": 13
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "admission",
+    "observed": {
+      "retry": 202,
+      "lookup_effects": 0,
+      "commit_order": [
+        2,
+        1
+      ]
+    },
+    "final": {
+      "effects": 2,
+      "effect_operations": [
+        1,
+        2
+      ],
+      "admissions": 2,
+      "retained": {
+        "\"example-key\"": 2
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 10
+        },
+        {
+          "id": 2,
+          "state": "succeeded",
+          "admitted": 11,
+          "terminal": 12,
+          "deadline": 21
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": 10
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "expire",
+        "op": 1,
+        "state": "pending",
+        "deadline": 10
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "admit",
+        "op": 2,
+        "deadline": 21
+      },
+      {
+        "t": 11,
+        "event": "response",
+        "op": 2,
+        "status": 202
+      },
+      {
+        "t": 12,
+        "event": "advance"
+      },
+      {
+        "t": 12,
+        "event": "terminal",
+        "op": 2,
+        "state": "succeeded",
+        "deadline": 21
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 10
+      }
+    ],
+    "round": 14
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "admission",
+    "observed": {
+      "retry": 202,
+      "lookup_effects": 0,
+      "commit_order": [
+        2,
+        1
+      ]
+    },
+    "final": {
+      "effects": 2,
+      "effect_operations": [
+        1,
+        2
+      ],
+      "admissions": 2,
+      "retained": {
+        "\"example-key\"": 2
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 10
+        },
+        {
+          "id": 2,
+          "state": "succeeded",
+          "admitted": 11,
+          "terminal": 12,
+          "deadline": 21
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": 10
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "expire",
+        "op": 1,
+        "state": "pending",
+        "deadline": 10
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "admit",
+        "op": 2,
+        "deadline": 21
+      },
+      {
+        "t": 11,
+        "event": "response",
+        "op": 2,
+        "status": 202
+      },
+      {
+        "t": 12,
+        "event": "advance"
+      },
+      {
+        "t": 12,
+        "event": "terminal",
+        "op": 2,
+        "state": "succeeded",
+        "deadline": 21
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 10
+      }
+    ],
+    "round": 15
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "admission",
+    "observed": {
+      "retry": 202,
+      "lookup_effects": 0,
+      "commit_order": [
+        2,
+        1
+      ]
+    },
+    "final": {
+      "effects": 2,
+      "effect_operations": [
+        1,
+        2
+      ],
+      "admissions": 2,
+      "retained": {
+        "\"example-key\"": 2
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 10
+        },
+        {
+          "id": 2,
+          "state": "succeeded",
+          "admitted": 11,
+          "terminal": 12,
+          "deadline": 21
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": 10
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "expire",
+        "op": 1,
+        "state": "pending",
+        "deadline": 10
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "admit",
+        "op": 2,
+        "deadline": 21
+      },
+      {
+        "t": 11,
+        "event": "response",
+        "op": 2,
+        "status": 202
+      },
+      {
+        "t": 12,
+        "event": "advance"
+      },
+      {
+        "t": 12,
+        "event": "terminal",
+        "op": 2,
+        "state": "succeeded",
+        "deadline": 21
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 10
+      }
+    ],
+    "round": 16
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "admission",
+    "observed": {
+      "retry": 202,
+      "lookup_effects": 0,
+      "commit_order": [
+        2,
+        1
+      ]
+    },
+    "final": {
+      "effects": 2,
+      "effect_operations": [
+        1,
+        2
+      ],
+      "admissions": 2,
+      "retained": {
+        "\"example-key\"": 2
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 10
+        },
+        {
+          "id": 2,
+          "state": "succeeded",
+          "admitted": 11,
+          "terminal": 12,
+          "deadline": 21
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": 10
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "expire",
+        "op": 1,
+        "state": "pending",
+        "deadline": 10
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "admit",
+        "op": 2,
+        "deadline": 21
+      },
+      {
+        "t": 11,
+        "event": "response",
+        "op": 2,
+        "status": 202
+      },
+      {
+        "t": 12,
+        "event": "advance"
+      },
+      {
+        "t": 12,
+        "event": "terminal",
+        "op": 2,
+        "state": "succeeded",
+        "deadline": 21
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 10
+      }
+    ],
+    "round": 17
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "admission",
+    "observed": {
+      "retry": 202,
+      "lookup_effects": 0,
+      "commit_order": [
+        2,
+        1
+      ]
+    },
+    "final": {
+      "effects": 2,
+      "effect_operations": [
+        1,
+        2
+      ],
+      "admissions": 2,
+      "retained": {
+        "\"example-key\"": 2
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 10
+        },
+        {
+          "id": 2,
+          "state": "succeeded",
+          "admitted": 11,
+          "terminal": 12,
+          "deadline": 21
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": 10
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "expire",
+        "op": 1,
+        "state": "pending",
+        "deadline": 10
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "admit",
+        "op": 2,
+        "deadline": 21
+      },
+      {
+        "t": 11,
+        "event": "response",
+        "op": 2,
+        "status": 202
+      },
+      {
+        "t": 12,
+        "event": "advance"
+      },
+      {
+        "t": 12,
+        "event": "terminal",
+        "op": 2,
+        "state": "succeeded",
+        "deadline": 21
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 10
+      }
+    ],
+    "round": 18
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "admission",
+    "observed": {
+      "retry": 202,
+      "lookup_effects": 0,
+      "commit_order": [
+        2,
+        1
+      ]
+    },
+    "final": {
+      "effects": 2,
+      "effect_operations": [
+        1,
+        2
+      ],
+      "admissions": 2,
+      "retained": {
+        "\"example-key\"": 2
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 10
+        },
+        {
+          "id": 2,
+          "state": "succeeded",
+          "admitted": 11,
+          "terminal": 12,
+          "deadline": 21
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": 10
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "expire",
+        "op": 1,
+        "state": "pending",
+        "deadline": 10
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "admit",
+        "op": 2,
+        "deadline": 21
+      },
+      {
+        "t": 11,
+        "event": "response",
+        "op": 2,
+        "status": 202
+      },
+      {
+        "t": 12,
+        "event": "advance"
+      },
+      {
+        "t": 12,
+        "event": "terminal",
+        "op": 2,
+        "state": "succeeded",
+        "deadline": 21
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 10
+      }
+    ],
+    "round": 19
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "admission",
+    "observed": {
+      "retry": 202,
+      "lookup_effects": 0,
+      "commit_order": [
+        2,
+        1
+      ]
+    },
+    "final": {
+      "effects": 2,
+      "effect_operations": [
+        1,
+        2
+      ],
+      "admissions": 2,
+      "retained": {
+        "\"example-key\"": 2
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 10
+        },
+        {
+          "id": 2,
+          "state": "succeeded",
+          "admitted": 11,
+          "terminal": 12,
+          "deadline": 21
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": 10
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "expire",
+        "op": 1,
+        "state": "pending",
+        "deadline": 10
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "admit",
+        "op": 2,
+        "deadline": 21
+      },
+      {
+        "t": 11,
+        "event": "response",
+        "op": 2,
+        "status": 202
+      },
+      {
+        "t": 12,
+        "event": "advance"
+      },
+      {
+        "t": 12,
+        "event": "terminal",
+        "op": 2,
+        "state": "succeeded",
+        "deadline": 21
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 10
+      }
+    ],
+    "round": 20
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "completion",
+    "observed": {
+      "retry": 409,
+      "lookup_effects": 0,
+      "commit_order": [
+        1
+      ]
+    },
+    "final": {
+      "effects": 1,
+      "effect_operations": [
+        1
+      ],
+      "admissions": 1,
+      "retained": {
+        "\"example-key\"": 1
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 25
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": null
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "retry",
+        "op": 1,
+        "status": 409
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 25
+      },
+      {
+        "t": 15,
+        "event": "retry",
+        "op": 1,
+        "status": 201
+      }
+    ],
+    "round": 1
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "completion",
+    "observed": {
+      "retry": 409,
+      "lookup_effects": 0,
+      "commit_order": [
+        1
+      ]
+    },
+    "final": {
+      "effects": 1,
+      "effect_operations": [
+        1
+      ],
+      "admissions": 1,
+      "retained": {
+        "\"example-key\"": 1
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 25
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": null
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "retry",
+        "op": 1,
+        "status": 409
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 25
+      },
+      {
+        "t": 15,
+        "event": "retry",
+        "op": 1,
+        "status": 201
+      }
+    ],
+    "round": 2
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "completion",
+    "observed": {
+      "retry": 409,
+      "lookup_effects": 0,
+      "commit_order": [
+        1
+      ]
+    },
+    "final": {
+      "effects": 1,
+      "effect_operations": [
+        1
+      ],
+      "admissions": 1,
+      "retained": {
+        "\"example-key\"": 1
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 25
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": null
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "retry",
+        "op": 1,
+        "status": 409
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 25
+      },
+      {
+        "t": 15,
+        "event": "retry",
+        "op": 1,
+        "status": 201
+      }
+    ],
+    "round": 3
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "completion",
+    "observed": {
+      "retry": 409,
+      "lookup_effects": 0,
+      "commit_order": [
+        1
+      ]
+    },
+    "final": {
+      "effects": 1,
+      "effect_operations": [
+        1
+      ],
+      "admissions": 1,
+      "retained": {
+        "\"example-key\"": 1
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 25
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": null
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "retry",
+        "op": 1,
+        "status": 409
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 25
+      },
+      {
+        "t": 15,
+        "event": "retry",
+        "op": 1,
+        "status": 201
+      }
+    ],
+    "round": 4
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "completion",
+    "observed": {
+      "retry": 409,
+      "lookup_effects": 0,
+      "commit_order": [
+        1
+      ]
+    },
+    "final": {
+      "effects": 1,
+      "effect_operations": [
+        1
+      ],
+      "admissions": 1,
+      "retained": {
+        "\"example-key\"": 1
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 25
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": null
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "retry",
+        "op": 1,
+        "status": 409
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 25
+      },
+      {
+        "t": 15,
+        "event": "retry",
+        "op": 1,
+        "status": 201
+      }
+    ],
+    "round": 5
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "completion",
+    "observed": {
+      "retry": 409,
+      "lookup_effects": 0,
+      "commit_order": [
+        1
+      ]
+    },
+    "final": {
+      "effects": 1,
+      "effect_operations": [
+        1
+      ],
+      "admissions": 1,
+      "retained": {
+        "\"example-key\"": 1
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 25
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": null
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "retry",
+        "op": 1,
+        "status": 409
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 25
+      },
+      {
+        "t": 15,
+        "event": "retry",
+        "op": 1,
+        "status": 201
+      }
+    ],
+    "round": 6
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "completion",
+    "observed": {
+      "retry": 409,
+      "lookup_effects": 0,
+      "commit_order": [
+        1
+      ]
+    },
+    "final": {
+      "effects": 1,
+      "effect_operations": [
+        1
+      ],
+      "admissions": 1,
+      "retained": {
+        "\"example-key\"": 1
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 25
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": null
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "retry",
+        "op": 1,
+        "status": 409
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 25
+      },
+      {
+        "t": 15,
+        "event": "retry",
+        "op": 1,
+        "status": 201
+      }
+    ],
+    "round": 7
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "completion",
+    "observed": {
+      "retry": 409,
+      "lookup_effects": 0,
+      "commit_order": [
+        1
+      ]
+    },
+    "final": {
+      "effects": 1,
+      "effect_operations": [
+        1
+      ],
+      "admissions": 1,
+      "retained": {
+        "\"example-key\"": 1
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 25
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": null
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "retry",
+        "op": 1,
+        "status": 409
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 25
+      },
+      {
+        "t": 15,
+        "event": "retry",
+        "op": 1,
+        "status": 201
+      }
+    ],
+    "round": 8
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "completion",
+    "observed": {
+      "retry": 409,
+      "lookup_effects": 0,
+      "commit_order": [
+        1
+      ]
+    },
+    "final": {
+      "effects": 1,
+      "effect_operations": [
+        1
+      ],
+      "admissions": 1,
+      "retained": {
+        "\"example-key\"": 1
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 25
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": null
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "retry",
+        "op": 1,
+        "status": 409
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 25
+      },
+      {
+        "t": 15,
+        "event": "retry",
+        "op": 1,
+        "status": 201
+      }
+    ],
+    "round": 9
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "completion",
+    "observed": {
+      "retry": 409,
+      "lookup_effects": 0,
+      "commit_order": [
+        1
+      ]
+    },
+    "final": {
+      "effects": 1,
+      "effect_operations": [
+        1
+      ],
+      "admissions": 1,
+      "retained": {
+        "\"example-key\"": 1
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 25
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": null
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "retry",
+        "op": 1,
+        "status": 409
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 25
+      },
+      {
+        "t": 15,
+        "event": "retry",
+        "op": 1,
+        "status": 201
+      }
+    ],
+    "round": 10
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "completion",
+    "observed": {
+      "retry": 409,
+      "lookup_effects": 0,
+      "commit_order": [
+        1
+      ]
+    },
+    "final": {
+      "effects": 1,
+      "effect_operations": [
+        1
+      ],
+      "admissions": 1,
+      "retained": {
+        "\"example-key\"": 1
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 25
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": null
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "retry",
+        "op": 1,
+        "status": 409
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 25
+      },
+      {
+        "t": 15,
+        "event": "retry",
+        "op": 1,
+        "status": 201
+      }
+    ],
+    "round": 11
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "completion",
+    "observed": {
+      "retry": 409,
+      "lookup_effects": 0,
+      "commit_order": [
+        1
+      ]
+    },
+    "final": {
+      "effects": 1,
+      "effect_operations": [
+        1
+      ],
+      "admissions": 1,
+      "retained": {
+        "\"example-key\"": 1
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 25
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": null
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "retry",
+        "op": 1,
+        "status": 409
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 25
+      },
+      {
+        "t": 15,
+        "event": "retry",
+        "op": 1,
+        "status": 201
+      }
+    ],
+    "round": 12
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "completion",
+    "observed": {
+      "retry": 409,
+      "lookup_effects": 0,
+      "commit_order": [
+        1
+      ]
+    },
+    "final": {
+      "effects": 1,
+      "effect_operations": [
+        1
+      ],
+      "admissions": 1,
+      "retained": {
+        "\"example-key\"": 1
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 25
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": null
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "retry",
+        "op": 1,
+        "status": 409
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 25
+      },
+      {
+        "t": 15,
+        "event": "retry",
+        "op": 1,
+        "status": 201
+      }
+    ],
+    "round": 13
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "completion",
+    "observed": {
+      "retry": 409,
+      "lookup_effects": 0,
+      "commit_order": [
+        1
+      ]
+    },
+    "final": {
+      "effects": 1,
+      "effect_operations": [
+        1
+      ],
+      "admissions": 1,
+      "retained": {
+        "\"example-key\"": 1
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 25
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": null
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "retry",
+        "op": 1,
+        "status": 409
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 25
+      },
+      {
+        "t": 15,
+        "event": "retry",
+        "op": 1,
+        "status": 201
+      }
+    ],
+    "round": 14
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "completion",
+    "observed": {
+      "retry": 409,
+      "lookup_effects": 0,
+      "commit_order": [
+        1
+      ]
+    },
+    "final": {
+      "effects": 1,
+      "effect_operations": [
+        1
+      ],
+      "admissions": 1,
+      "retained": {
+        "\"example-key\"": 1
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 25
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": null
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "retry",
+        "op": 1,
+        "status": 409
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 25
+      },
+      {
+        "t": 15,
+        "event": "retry",
+        "op": 1,
+        "status": 201
+      }
+    ],
+    "round": 15
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "completion",
+    "observed": {
+      "retry": 409,
+      "lookup_effects": 0,
+      "commit_order": [
+        1
+      ]
+    },
+    "final": {
+      "effects": 1,
+      "effect_operations": [
+        1
+      ],
+      "admissions": 1,
+      "retained": {
+        "\"example-key\"": 1
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 25
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": null
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "retry",
+        "op": 1,
+        "status": 409
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 25
+      },
+      {
+        "t": 15,
+        "event": "retry",
+        "op": 1,
+        "status": 201
+      }
+    ],
+    "round": 16
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "completion",
+    "observed": {
+      "retry": 409,
+      "lookup_effects": 0,
+      "commit_order": [
+        1
+      ]
+    },
+    "final": {
+      "effects": 1,
+      "effect_operations": [
+        1
+      ],
+      "admissions": 1,
+      "retained": {
+        "\"example-key\"": 1
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 25
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": null
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "retry",
+        "op": 1,
+        "status": 409
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 25
+      },
+      {
+        "t": 15,
+        "event": "retry",
+        "op": 1,
+        "status": 201
+      }
+    ],
+    "round": 17
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "completion",
+    "observed": {
+      "retry": 409,
+      "lookup_effects": 0,
+      "commit_order": [
+        1
+      ]
+    },
+    "final": {
+      "effects": 1,
+      "effect_operations": [
+        1
+      ],
+      "admissions": 1,
+      "retained": {
+        "\"example-key\"": 1
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 25
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": null
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "retry",
+        "op": 1,
+        "status": 409
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 25
+      },
+      {
+        "t": 15,
+        "event": "retry",
+        "op": 1,
+        "status": 201
+      }
+    ],
+    "round": 18
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "completion",
+    "observed": {
+      "retry": 409,
+      "lookup_effects": 0,
+      "commit_order": [
+        1
+      ]
+    },
+    "final": {
+      "effects": 1,
+      "effect_operations": [
+        1
+      ],
+      "admissions": 1,
+      "retained": {
+        "\"example-key\"": 1
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 25
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": null
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "retry",
+        "op": 1,
+        "status": 409
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 25
+      },
+      {
+        "t": 15,
+        "event": "retry",
+        "op": 1,
+        "status": 201
+      }
+    ],
+    "round": 19
+  },
+  {
+    "case": "original-comment-order",
+    "policy": "completion",
+    "observed": {
+      "retry": 409,
+      "lookup_effects": 0,
+      "commit_order": [
+        1
+      ]
+    },
+    "final": {
+      "effects": 1,
+      "effect_operations": [
+        1
+      ],
+      "admissions": 1,
+      "retained": {
+        "\"example-key\"": 1
+      },
+      "ops": [
+        {
+          "id": 1,
+          "state": "succeeded",
+          "admitted": 0,
+          "terminal": 15,
+          "deadline": 25
+        }
+      ]
+    },
+    "trace": [
+      {
+        "t": 0,
+        "event": "admit",
+        "op": 1,
+        "deadline": null
+      },
+      {
+        "t": 0,
+        "event": "response",
+        "op": 1,
+        "status": 202
+      },
+      {
+        "t": 11,
+        "event": "advance"
+      },
+      {
+        "t": 11,
+        "event": "lookup",
+        "effects": 0
+      },
+      {
+        "t": 11,
+        "event": "retry",
+        "op": 1,
+        "status": 409
+      },
+      {
+        "t": 15,
+        "event": "advance"
+      },
+      {
+        "t": 15,
+        "event": "terminal",
+        "op": 1,
+        "state": "succeeded",
+        "deadline": 25
+      },
+      {
+        "t": 15,
+        "event": "retry",
+        "op": 1,
+        "status": 201
+      }
+    ],
+    "round": 20
+  }
+]

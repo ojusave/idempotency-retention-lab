@@ -1,0 +1,20 @@
+PASS: 76 scenario-policy executions; 20 synchronized concurrency rounds per selected policy.
+concurrent-retries admission n=20 effects=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2] observed={"pending_statuses": [202, 409, 409, 409, 409, 409, 409, 409], "terminal_statuses": null}
+concurrent-retries completion n=20 effects=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] observed={"pending_statuses": [409, 409, 409, 409, 409, 409, 409, 409], "terminal_statuses": [201, 201, 201, 201, 201, 201, 201, 201]}
+concurrent-retries response n=20 effects=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2] observed={"pending_statuses": [202, 409, 409, 409, 409, 409, 409, 409], "terminal_statuses": null}
+confirmed-cancellation completion n=1 effects=[1] observed={"before_expiry": 410, "at_expiry": 202}
+delayed-arrival completion n=1 effects=[2] observed={"dispatch": 9, "arrival": 19, "expiry": 18, "retry": 202}
+early-202-empty-lookup admission n=1 effects=[2] observed={"retry": 202, "lookup": 0}
+early-202-empty-lookup completion n=1 effects=[1] observed={"retry": 409, "lookup": 0}
+early-202-empty-lookup response n=1 effects=[2] observed={"retry": 202, "lookup": 0}
+expiry-boundary completion n=1 effects=[2] observed={"before_expiry": 201, "at_expiry": [202, 409, 409, 409, 409, 409, 409, 409]}
+full-post-completion-window completion n=1 effects=[1] observed={"retry": 201}
+full-post-completion-window pending-only n=1 effects=[2] observed={"retry": 202}
+lost-202 completion n=1 effects=[1] observed={"first_response": "lost-202", "retry": 409}
+lost-202 response n=1 effects=[2] observed={"first_response": "lost-202", "retry": 202}
+lost-response admission n=1 effects=[2] observed={"first_response": "lost", "retry_t9": 201, "retry_t11": 202}
+lost-response completion n=1 effects=[1] observed={"first_response": "lost", "retry_t9": 201, "retry_t11": 201}
+lost-response response n=1 effects=[1] observed={"first_response": "lost", "retry_t9": 201, "retry_t11": 201}
+unconfirmed-cancellation cancel-signal n=1 effects=[2] observed={"retry": 202}
+unconfirmed-cancellation completion n=1 effects=[1] observed={"retry": 409}
+unresolved-operation completion n=1 effects=[0] observed={"retry": 409, "terminal_replay": 410}

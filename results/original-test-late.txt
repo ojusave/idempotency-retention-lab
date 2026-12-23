@@ -1,0 +1,8 @@
+test_coverage (test_late.Timing.test_coverage) ... ok
+test_matched (test_late.Timing.test_matched) ... ok
+test_two_read_rule (test_late.Timing.test_two_read_rule) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.006s
+
+OK

@@ -1,0 +1,17 @@
+test_all_subsets (test_lab.TestReplay.test_all_subsets) ... ok
+test_booked_counts (test_lab.TestReplay.test_booked_counts) ... ok
+test_challenge (test_lab.TestReplay.test_challenge) ... ok
+test_digests (test_lab.TestReplay.test_digests) ... ok
+test_early (test_lab.TestReplay.test_early) ... ok
+test_live_sqlite (test_lab.TestReplay.test_live_sqlite) ... {'engine': 'SQLite', 'version': '3.55.0', 'matched': 1930, 'sha256': '93c893d30e9324bb531f1bc07b14221a9a01bb63eb34f0bf6bf7bd9ecd0355c3'}
+ok
+test_order (test_lab.TestReplay.test_order) ... ok
+test_retain (test_lab.TestReplay.test_retain) ... ok
+test_snapshot (test_lab.TestReplay.test_snapshot) ... ok
+test_sold_out (test_lab.TestReplay.test_sold_out) ... ok
+test_total (test_lab.TestReplay.test_total) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.477s
+
+OK
