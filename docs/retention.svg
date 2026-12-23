@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title desc">
+  <title id="title">Same key, different expiry policies</title>
+  <desc id="desc">A first operation is admitted at tick zero. With a ten-tick admission-relative retention period, a retry is admitted at tick eleven and two effects commit. With completion-relative retention, the retry conflicts, the original commits once at tick fifteen, and its key remains protected until tick twenty-five. Columns show event order, not elapsed-time scale.</desc>
+  <defs>
+    <style>
+      text {font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;}
+      .title {font-size:21px;font-weight:700;fill:#182b3b}
+      .small {font-size:13px;fill:#526677}
+      .time {font-size:12px;font-weight:600;fill:#536879}
+      .lane {font-size:15px;font-weight:700;fill:#182b3b}
+      .label {font-size:13px;font-weight:600;fill:#182b3b}
+      .number {font-size:26px;font-weight:800}
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="959" height="399" rx="15" fill="#ffffff" stroke="#dbe5ed"/>
+  <text x="26" y="31" class="title">Same key. Same operation. Different expiry rules.</text>
+  <text x="26" y="52" class="small">Retention P = 10 logical ticks · retry arrives while the first operation is pending</text>
+
+  <g class="time" text-anchor="middle">
+    <text x="200" y="88">t = 0</text>
+    <text x="330" y="88">t = 10</text>
+    <text x="450" y="88">t = 11</text>
+    <text x="570" y="88">t = 12</text>
+    <text x="700" y="88">t = 15</text>
+    <text x="860" y="88">t = 25</text>
+  </g>
+  <g fill="none" stroke="#dbe5ed" stroke-dasharray="3 5">
+    <path d="M200 100V364 M330 100V364 M450 100V364 M570 100V364 M700 100V364 M860 100V364"/>
+  </g>
+
+  <rect x="15" y="105" width="930" height="119" rx="10" fill="#fff6f5" stroke="#f1d1ce"/>
+  <text x="29" y="131" class="lane">Admission</text>
+  <text x="29" y="148" class="small">TTL starts at 0</text>
+  <text x="29" y="183" class="number" fill="#b93830">2</text>
+  <text x="48" y="183" class="label" fill="#b93830">effects</text>
+  <path d="M200 153H330" stroke="#b93830" stroke-width="8" stroke-linecap="round"/>
+  <path d="M330 153H700" stroke="#d79a94" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <g text-anchor="middle" class="label">
+    <circle cx="200" cy="153" r="6" fill="#b93830"/>
+    <text x="200" y="139">Admitted · 202</text>
+    <circle cx="330" cy="153" r="7" fill="#fff6f5" stroke="#b93830" stroke-width="2"/>
+    <text x="330" y="173">Key expires</text>
+    <circle cx="450" cy="153" r="6" fill="#b93830"/>
+    <text x="450" y="139">Retry · 202</text>
+    <circle cx="570" cy="153" r="6" fill="#b93830"/>
+    <text x="570" y="173">Retry commits</text>
+    <circle cx="700" cy="153" r="6" fill="#b93830"/>
+    <text x="700" y="139">Original commits</text>
+  </g>
+  <text x="200" y="208" class="small">The retry creates a second operation before the original finishes.</text>
+
+  <rect x="15" y="238" width="930" height="119" rx="10" fill="#f0f9f5" stroke="#c7e5d5"/>
+  <text x="29" y="264" class="lane">Completion</text>
+  <text x="29" y="281" class="small">TTL starts at 15</text>
+  <text x="29" y="316" class="number" fill="#20754c">1</text>
+  <text x="48" y="316" class="label" fill="#20754c">effect</text>
+  <path d="M200 286H700" stroke="#20754c" stroke-width="8" stroke-linecap="round"/>
+  <path d="M700 286H860" stroke="#62ac85" stroke-width="8" stroke-linecap="round"/>
+  <g text-anchor="middle" class="label">
+    <circle cx="200" cy="286" r="6" fill="#20754c"/>
+    <text x="200" y="272">Admitted · 202</text>
+    <circle cx="450" cy="286" r="6" fill="#20754c"/>
+    <text x="450" y="272">Retry · 409</text>
+    <circle cx="700" cy="286" r="6" fill="#20754c"/>
+    <text x="700" y="272">Original commits</text>
+    <circle cx="860" cy="286" r="7" fill="#f0f9f5" stroke="#20754c" stroke-width="2"/>
+    <text x="860" y="306">Key expires</text>
+  </g>
+  <text x="200" y="339" class="small">Pending operation stays protected. The full replay window begins at completion.</text>
+  <text x="26" y="382" class="small">Event order is shown left to right; spacing is not proportional to elapsed time.</text>
+</svg>
